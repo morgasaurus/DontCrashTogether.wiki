@@ -4,7 +4,7 @@ DontCrashTogether is a windows application for backing up and restoring worlds i
 
 ### Getting Started
 
-First be sure that you have installed the video game Don't Starve Together and hosted at least one world in order to generate save data.  Then when you first run DontCrashTogether, the program should automatically detect the world save directory.  If it does not, then go to options > settings and set the world save directory which is usually CurrentUsersDocumentsFolder\Klei\DoNotStarveTogether.  The program will parse the world data which may take a few seconds.
+First be sure that you have installed the video game Don't Starve Together and hosted at least one world in order to generate save data.  Then when you first run DontCrashTogether, the program should automatically detect the world save directory.  If it does not, then select Options > Settings and choose the Save Directory.  By default, the save directory lives in the current user's documents folder in the path Klei\DoNotStarveTogether.  After the save directory is detected or selected, the program will parse the world data which may take a few seconds.
 
 Now inside the main program window you should see a list of worlds with entries that look like [1, 0123456789ABCDEF: My World - 12-31-2015 11:59 PM].  The first number is the slot number, the second 16-digit code is the session ID, after that is the world name and finally the date and time the world was last saved.  Some of the entries may look like [5, Empty Slot] which means there is no world saved to that slot.
 
